@@ -1,0 +1,11 @@
+UserID,Page,SessionDuration,PageViews,BounceRate,TrafficSource,Device,ExitPage
+101,Home,5,3,20,Google,Mobile,No
+102,Products,2,1,80,Facebook,Desktop,Yes
+103,Cart,10,5,15,Google,Mobile,No
+104,Checkout,1,1,90,Instagram,Mobile,Yes
+105,Home,7,4,25,Direct,Desktop,No
+106,Products,3,2,70,Google,Tablet,Yes
+107,Cart,8,4,30,Facebook,Mobile,No
+108,Checkout,2,1,85,Instagram,Desktop,Yes
+109,Home,6,3,20,Google,Desktop,No
+110,Products,4,2,60,Direct,Mobile,Yes
